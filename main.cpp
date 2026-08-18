@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 /*
 * Author: Kevin Ramirez
 * Date: 8/14/26
@@ -300,5 +299,4 @@ void clearBuffer()
 {
 	std::cin.clear();
 	std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
->>>>>>> Stashed changes
 }
